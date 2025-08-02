@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.1",
+    "google-it": "^1.6.4"
+  }
+}

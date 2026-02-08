@@ -8,7 +8,8 @@ You need to give him the project files. The easiest way is to zip the entire fol
 
 - `network_client.js` (the client he will run)
 - `package.json` and `package-lock.json` (so he can install the correct software)
-- `newserver.js` (for his reference)
+- `server.js` (for the WebSocket MCP server)
+- `beginner-mcps/` (extra beginner-friendly MCP servers)
 - This `INSTRUCTIONS.md` file.
 
 ---
@@ -16,9 +17,9 @@ You need to give him the project files. The easiest way is to zip the entire fol
 ## Step 2: Instructions for YOU (The Server Host)
 
 ### 1. Start Your Server
-Open a terminal in your project folder and run your new server file:
+Open a terminal in your project folder and run your WebSocket server file:
 ```bash
-node newserver.js
+node server.js
 ```
 You should see a message like "MCP Server is running on WebSocket port: 3000". Leave this terminal running.
 
@@ -58,4 +59,27 @@ For example:
 node network_client.js wss://cunning-monster-rarely.ngrok-free.app
 ```
 
-If it works, he will see a list of your server's tools and the contents of your project directory. You will see connection and activity logs in your running `newserver.js` terminal.
+If it works, he will see a list of your server's tools and the contents of your project directory. You will see connection and activity logs in your running `server.js` terminal.
+
+---
+
+## Step 4: Beginner-Friendly MCP Servers (Local Only)
+
+These MCPs run over **stdio** (not WebSocket) and are great for learning. Each one has simple tools.
+
+### Run the Math MCP
+```bash
+node beginner-mcps/math_server.js
+```
+
+### Run the Text MCP
+```bash
+node beginner-mcps/text_server.js
+```
+
+### Run the Time MCP
+```bash
+node beginner-mcps/time_server.js
+```
+
+You can connect to these with any MCP-compatible client that supports stdio.
